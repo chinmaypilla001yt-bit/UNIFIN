@@ -1,6 +1,14 @@
 # UNIFIN — Unified Financial Intelligence OS
 
-Multi-page institutional marketing site built with Next.js (App Router), TypeScript and Tailwind CSS v4.
+> **Live site:** https://unifin-two.vercel.app/
+
+UNIFIN is a modular institutional financial intelligence platform — a unified operating system for finance teams. It connects **six specialist engines** (DealMind AI, QuantPilot AI, DiligenceOS, SignalForge, AuditTrail AI, PortfolioOS) through one shared foundation of permission-aware access, AI orchestration, governed workflows, source provenance, auditability and human review.
+
+It is an institutional marketing site built with Next.js (App Router), TypeScript and Tailwind CSS v4. All interface data is illustrative; no customers, certifications, integrations or performance figures are claimed.
+
+## Deployed link
+
+The production site is live at **https://unifin-two.vercel.app/**. All internal routes, interactive demos, and industry configurations can be explored there.
 
 ## Deploy to Vercel (zero configuration)
 
